@@ -4,7 +4,7 @@
 
 I've been building software professionally since 2016, mostly web applications and APIs in C# and .NET. I'm now at Russell Investments, and before that I worked on wealth management, employee lending and national healthcare registries. Lately I've been building with LLMs, including a workflow automation engine with AI agent nodes.
 
-[![Website](https://img.shields.io/badge/Website-Visit-0B5D4E?style=for-the-badge)](https://ershamsadkhan.github.io)
+[![Website](https://img.shields.io/badge/Website-Visit-0B5D4E?style=for-the-badge)](https://shamsadkhan.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shamsad-khan/)
 
 ## Featured projects
