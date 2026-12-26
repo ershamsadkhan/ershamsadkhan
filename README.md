@@ -1,8 +1,8 @@
 # Hi, I'm Shamsad Khan 👋
 
-**Senior Software Engineer · .NET, cloud and microservices · Mumbai, India**
+**Senior Application Developer at Russell Investments · .NET, cloud and microservices · Mumbai, India**
 
-I've been building software professionally since 2016, mostly web applications and APIs in C# and .NET. My work has covered wealth management, employee lending and national healthcare registries. Lately I've been building with LLMs, including a workflow automation engine with AI agent nodes.
+I've been building software professionally since 2016, mostly web applications and APIs in C# and .NET. I'm now at Russell Investments, and before that I worked on wealth management, employee lending and national healthcare registries. Lately I've been building with LLMs, including a workflow automation engine with AI agent nodes.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shamsad-khan/)
 
@@ -38,9 +38,14 @@ I've been building software professionally since 2016, mostly web applications a
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## Background
+## Experience
 
-- **Fintech:** salary-linked loans and advances on AWS microservices, plus wealth management portals for banks and relationship managers
-- **Healthcare:** newborn screening software, and UK registries for joint replacement and neuromodulation
-- **Certification:** Microsoft Certified: Azure Fundamentals (AZ-900)
-- **Education:** B.E. in Computer Engineering, St. Francis Institute of Technology, Mumbai
+- **Russell Investments** (April 2024 to now): Senior Application Developer 1, working with C#, .NET microservices, AWS and Azure DevOps
+- **Blenheim Chalcot** (July 2022 to 2024): Senior Software Engineer on Salary Finance, which offers employees salary-linked loans and advances
+- **NEC Software Solutions India** (June 2019 to June 2022): Senior Software Engineer on newborn screening software and UK registries for joint replacement and neuromodulation
+- **Miles Software Solutions** (August 2016 to May 2019): Software Engineer on wealth management portals for banks and relationship managers
+
+## Education and certifications
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- B.E. in Computer Engineering, St. Francis Institute of Technology, Mumbai
